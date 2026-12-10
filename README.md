@@ -1,3 +1,4 @@
+https://doi.org/10.5281/zenodo.25018641
 # TOE-Coalescent: Formalization in Lean 4 of Coalescent Operative Metaphysics
 
 This repository contains the interactive theorem proving formalization in **Lean 4** for the **Coalescent Operative Metaphysics** framework (TOE-Coalescent).
