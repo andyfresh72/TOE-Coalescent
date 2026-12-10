@@ -168,7 +168,7 @@ section Postilla_LightAsDiapason
 open SymplecticState
 
 /-- Condizione di Diapason: Stato di Equilibrio Invariantivo A ≈ Π (𝚯 = 1, T(x) = 0) -/
-def IsDiapasonState (st : SymplecticState) : Prop := st.A = st.Pi
+def IsDiapasonState (st : SymplecticState) : Prop := st.scartoVitale < zeta_0
 
 /-- Il Diapason rappresenta l'azzeramento del tempo proprio T(x) = 0
     sulla Sfera di Riemann (ℂP¹) per la propagazione della luce. -/
