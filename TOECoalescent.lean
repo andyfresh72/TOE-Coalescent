@@ -22,10 +22,9 @@ import CoalescentOntologyDeep
 import CoalescentTopology
 import CoalescentUnification
 
--- 5. Moduli di Biologia, Mente ed Etica dell'IA
+-- 5. Moduli di Biologia, Mente
 import CoalescentBiology
 import CoalescentMind
-import CoalescentAIEthics
 
 -- 6. I 4 moduli di risoluzione del referee severo (Release v2.0)
 import CoalescentRenormalization
