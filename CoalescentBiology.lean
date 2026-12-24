@@ -2,6 +2,9 @@ import Mathlib.Analysis.Complex.Basic
 import Mathlib.Tactic.Linarith
 import Mathlib.Tactic.Positivity
 
+set_option linter.style.longLine false
+set_option linter.style.whitespace false
+
 /-!
 # Coalescent Biology & Evolutionary Framework (Lean 4)
 - Module: CoalescentBiology.lean
@@ -32,11 +35,13 @@ axiom zeta_0_pos : zeta_0 > 0
 def SymplecticBiologicalInvariance (st : BiologicalCoalescentState) : Prop :=
   st.A * st.P = zeta_0 ^ 2
 
-/-- **Indice di Criticità Coalescente del DNA (K_c)**: K_c := (A + P) / (2 * ζ₀) -/
+/-- **Indice di Criticità Coalescente del DNA (K_c)**:
+    K_c := (A + P) / (2 * ζ₀) -/
 def CoalescentCriticality (st : BiologicalCoalescentState) : ℝ :=
   (st.A + st.P) / (2 * zeta_0)
 
-/-- **Variazione Orientata dell'Anti-Caso (Δ_bios)**: Δ_bios := (A - P)² / (2 * ζ₀²) -/
+/-- **Variazione Orientata dell'Anti-Caso (Δ_bios)**:
+    Δ_bios := (A - P)² / (2 * ζ₀²) -/
 def AntiChanceVariance (st : BiologicalCoalescentState) : ℝ :=
   (st.A - st.P) ^ 2 / (2 * zeta_0 ^ 2)
 
@@ -49,15 +54,20 @@ theorem dna_tuning_fork_criticality_bound
     CoalescentCriticality st ≥ 1 := by
   dsimp [CoalescentCriticality]
   have h_eq : st.A * st.P = zeta_0 ^ 2 := h_inv
-  have h_sum_sq : (st.A + st.P) ^ 2 ≥ 4 * zeta_0 ^ 2 := by
-    calc (st.A + st.P) ^ 2
-      _ = st.A ^ 2 + st.P ^ 2 + 2 * (st.A * st.P) := by ring
-      _ ≥ 2 * (st.A * st.P) + 2 * (st.A * st.P) := by linarith [sq_nonneg (st.A - st.P)]
-      _ = 4 * (st.A * st.P) := by ring
-      _ = 4 * zeta_0 ^ 2 := by rw [h_eq]
-  have h_sum_pos : st.A + st.P > 0 := by linarith [st.A_pos, st.P_pos]
+  have h_identity : (st.A + st.P - 2 * zeta_0) * (st.A + st.P + 2 * zeta_0) = (st.A - st.P) ^ 2 := by
+    calc (st.A + st.P - 2 * zeta_0) * (st.A + st.P + 2 * zeta_0)
+      _ = (st.A + st.P) ^ 2 - 4 * zeta_0 ^ 2 := by ring
+      _ = (st.A + st.P) ^ 2 - 4 * (st.A * st.P) := by rw [← h_eq]
+      _ = (st.A - st.P) ^ 2 := by ring
+  have h_nonneg : (st.A + st.P - 2 * zeta_0) * (st.A + st.P + 2 * zeta_0) ≥ 0 := by
+    rw [h_identity]
+    exact sq_nonneg (st.A - st.P)
+  have h_sum_plus : st.A + st.P + 2 * zeta_0 > 0 := by
+    linarith [st.A_pos, st.P_pos, zeta_0_pos]
+  have h_diff_ge : st.A + st.P - 2 * zeta_0 ≥ 0 := by
+    nlinarith [h_nonneg, h_sum_plus]
   have h_2z_pos : 2 * zeta_0 > 0 := by linarith [zeta_0_pos]
-  nlinarith
+  exact (le_div_iff₀ h_2z_pos).mpr (by linarith [h_diff_ge])
 
 /-- **TEOREMA 2: NON-NEGATIVITÀ E ORIENTAMENTO DELL'ANTI-CASO EVOLUTIVO**
     Dimostra che la variazione adattativa dell'anti-caso è sempre non-negativa (Δ_bios ≥ 0),
@@ -73,8 +83,7 @@ theorem antichance_oriented_evolution_positivity
   exact div_nonneg h_sq_nonneg (by linarith)
 
 /-- **TEOREMA 3: CONSERVAZIONE DELL'INVARIANZA SIMPLETTICA NEL BIOS**
-    Dimostra che lo stato della doppia elica del DNA mantiene inalterata l'invarianza simplettica A · P = ζ₀²
-    anche in presenza di fluttuazioni della criticità molecolare. -/
+    Dimostra che lo stato della doppia elica del DNA mantiene inalterata l'invarianza simplettica. -/
 theorem dual_hypersurface_memory_preservation
     (st : BiologicalCoalescentState)
     (h_inv : SymplecticBiologicalInvariance st) :
