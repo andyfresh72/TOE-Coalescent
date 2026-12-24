@@ -1,5 +1,4 @@
-import Mathlib.Basic.Real.Basic
-import Mathlib.Basic.Complex.Basic
+import Mathlib.Analysis.Complex.Basic
 import Mathlib.Tactic.Linarith
 import Mathlib.Tactic.Positivity
 import Mathlib.Tactic.FieldSimp
@@ -12,7 +11,7 @@ noncomputable section Main
 /-!
 ====================================================================
   MODULO Lean 4: COALESCENT INDEPENDENT FRAMEWORK
-  File: CoalescentIndependentFramework.lean
+  File: dimostrazione.lean (Modulo Madre Fondante del Modello Coalescente)
 
   Mappatura Integrale di Indipendenza Formale:
   • SEZIONE I:   Primitivi e Coordinazione Simplettica
@@ -168,7 +167,7 @@ section Postilla_LightAsDiapason
 open SymplecticState
 
 /-- Condizione di Diapason: Stato di Equilibrio Invariantivo A ≈ Π (𝚯 = 1, T(x) = 0) -/
-def IsDiapasonState (st : SymplecticState) : Prop := st.scartoVitale < zeta_0
+def IsDiapasonState (st : SymplecticState) : Prop := st.A = st.Pi
 
 /-- Il Diapason rappresenta l'azzeramento del tempo proprio T(x) = 0
     sulla Sfera di Riemann (ℂP¹) per la propagazione della luce. -/
