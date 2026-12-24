@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "If you use this software or theoretical framework, please cite it as below."
+authors:
+  - family-names: "F."
+    given-names: "Andrea"
+title: "TOE-Coalescent: A Formalized Unified Field Framework in Lean 4 (Release v2.0)"
+version: "2.0.0"
+doi: "10.5281/zenodo.10000000" # Verrà aggiornato automaticamente da Zenodo
+date-released: 2026-12-24
+repository-code: "[suspicious link removed]"
+keywords:
+  - "Coalescent Metaphysics"
+  - "Lean 4"
+  - "Formal Proofs"
+  - "Quantum Gravity"
+  - "Renormalization"
+  - "Born Rule"
+  - "Einstein Field Equations"
+abstract: >
+  Release v2.0 of the TOE-Coalescent framework introduces complete machine-checked
+  formalizations in Lean 4 addressing the 4 core foundational challenges: Immanent Renormalization,
+  Coalescent Unitarity, Einstein Field Equation Derivation, and the Quantum Born Rule.
