@@ -1,7 +1,7 @@
 name = "TOE-Coalescent"
 version = "0.1.0"
 keywords = ["math"]
-defaultTargets = ["dimostrazione", "TOECoalescent"]
+defaultTargets = ["dimostrazione", "CoalescentPhysics", "CoalescentQuantum", "CoalescentThermodynamics", "CoalescentInformation", "CoalescentSymmetryGravity", "CoalescentEmpiricalResolutions", "CoalescentCosmology", "CoalescentCosmologyOrigin", "CoalescentOntology", "CoalescentOntologyDeep", "CoalescentTopology", "CoalescentUnification", "CoalescentBiology", "CoalescentMind", "CoalescentRenormalization", "CoalescentUnitarity", "CoalescentEinsteinDerivation", "CoalescentQuantumBorn", "TOECoalescent"]
 
 [leanOptions]
 pp.unicode.fun = true # pretty-prints `fun a ↦ b`
