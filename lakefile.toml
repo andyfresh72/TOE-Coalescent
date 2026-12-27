@@ -15,4 +15,61 @@ scope = "leanprover-community"
 rev = "v4.37.0-rc2"
 
 [[lean_lib]]
+name = "dimostrazione"
+
+[[lean_lib]]
+name = "CoalescentPhysics"
+
+[[lean_lib]]
+name = "CoalescentQuantum"
+
+[[lean_lib]]
+name = "CoalescentThermodynamics"
+
+[[lean_lib]]
+name = "CoalescentInformation"
+
+[[lean_lib]]
+name = "CoalescentSymmetryGravity"
+
+[[lean_lib]]
+name = "CoalescentEmpiricalResolutions"
+
+[[lean_lib]]
+name = "CoalescentCosmology"
+
+[[lean_lib]]
+name = "CoalescentCosmologyOrigin"
+
+[[lean_lib]]
+name = "CoalescentOntology"
+
+[[lean_lib]]
+name = "CoalescentOntologyDeep"
+
+[[lean_lib]]
+name = "CoalescentTopology"
+
+[[lean_lib]]
+name = "CoalescentUnification"
+
+[[lean_lib]]
+name = "CoalescentBiology"
+
+[[lean_lib]]
+name = "CoalescentMind"
+
+[[lean_lib]]
+name = "CoalescentRenormalization"
+
+[[lean_lib]]
+name = "CoalescentUnitarity"
+
+[[lean_lib]]
+name = "CoalescentEinsteinDerivation"
+
+[[lean_lib]]
+name = "CoalescentQuantumBorn"
+
+[[lean_lib]]
 name = "TOECoalescent"
