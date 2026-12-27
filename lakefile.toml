@@ -1,7 +1,7 @@
 name = "TOE-Coalescent"
 version = "0.1.0"
 keywords = ["math"]
-defaultTargets = ["dimostrazione", "CoalescentPhysics", "CoalescentQuantum", "CoalescentThermodynamics", "CoalescentInformation", "CoalescentSymmetryGravity", "CoalescentEmpiricalResolutions", "CoalescentCosmology", "CoalescentCosmologyOrigin", "CoalescentOntology", "CoalescentOntologyDeep", "CoalescentTopology", "CoalescentUnification", "CoalescentBiology", "CoalescentMind", "CoalescentRenormalization", "CoalescentUnitarity", "CoalescentEinsteinDerivation", "CoalescentQuantumBorn", "TOECoalescent"]
+defaultTargets = ["dimostrazione", "CoalescentPhysics", "CoalescentQuantum", "CoalescentThermodynamics", "CoalescentInformation", "CoalescentSymmetryGravity", "CoalescentEmpiricalResolutions", "CoalescentCosmology", "CoalescentCosmologyOrigin", "CoalescentOntology", "CoalescentOntologyDeep", "CoalescentTopology", "CoalescentUnification", "CoalescentBiology", "CoalescentMind", "CoalescentRenormalization", "CoalescentUnitarity", "CoalescentEinsteinDerivation", "CoalescentQuantumBorn"]
 
 [leanOptions]
 pp.unicode.fun = true # pretty-prints `fun a ↦ b`
@@ -69,6 +69,3 @@ name = "CoalescentEinsteinDerivation"
 
 [[lean_lib]]
 name = "CoalescentQuantumBorn"
-
-[[lean_lib]]
-name = "TOECoalescent"
