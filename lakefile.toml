@@ -1,7 +1,7 @@
 name = "TOE-Coalescent"
 version = "0.1.0"
 keywords = ["math"]
-defaultTargets = ["TOECoalescent"]
+defaultTargets = ["dimostrazione", "TOECoalescent"]
 
 [leanOptions]
 pp.unicode.fun = true # pretty-prints `fun a ↦ b`
