@@ -29,7 +29,8 @@ axiom zeta_0_pos : zeta_0 > 0
 
 /-- **Spazio delle Fasi Simplettico Coniugato MAC / MEC**:
     MAC (Massa Attuale Coalescente - Inerzia Scalare di Higgs, Polo d'Atto A)
-    MEC (Massa Efficace Coalescente - Potenziale Gravitazionale del Gravitone, Polo del Possibile Π) -/
+    MEC (Massa Efficace Coalescente - Potenziale Gravitazionale
+         del Gravitone, Polo del Possibile Π) -/
 structure CoalescentMassState where
   MAC : ℝ   -- Massa Inerziale (Polo d'Atto A > 0)
   MEC : ℝ   -- Massa Gravitazionale (Polo del Possibile Π > 0)
@@ -57,9 +58,8 @@ theorem equivalence_principle_derived
       _ = zeta_0 ^ 2 := h_anchor
   have h_eq : st.MEC = zeta_0 := by
     nlinarith [st.MEC_pos, hz, h_sq]
-  rw [h_eq]
-  rw [h_diapason]
-  exact ⟨h_eq, h_eq⟩
+  have h_mac : st.MAC = zeta_0 := by rw [h_diapason, h_eq]
+  exact ⟨h_mac, h_eq⟩
 
 /-- **GEMMA 2: RISOLUZIONE DELLA MATERIA OSCURA VIA OPACITÀ DI BACH**:
     In assenza di materia particellare esotica (m_wimp = 0), l'effetto di curvatura
