@@ -1,0 +1,23 @@
+name: Lean 4 CI
+
+on:
+  push:
+    branches: [ "main", "master" ]
+  pull_request:
+    branches: [ "main", "master" ]
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Lean 4
+        uses: leanprover/lean-action@v1
+
+      - name: Get Mathlib Cache
+        run: lake exe cache get || true
+
+      - name: Build Project
+        run: lake build
