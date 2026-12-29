@@ -32,7 +32,8 @@ The repository is organized into **22 machine-verified Lean 4 modules** across c
 
 ### 4. Symplectic Topology & Non-Singular Origin (`v2.0.0`)
 * **`CoalescentTopology.lean`**: Symplectic manifold invariants, topological non-triviality, and phase flow smoothness.
-* **`CoalescentOntologyDeep.lean`**: Deep ontodynamic axiomatics, Act-Potential duality, and invariant harmonic bounds.
+* **`CoalescentOntology.lean`**: Fundamental ontodynamic axiomatics of Act-Potential duality and phase space invariant A · Π = ζ₀².
+* **`CoalescentOntologyDeep.lean`**: Deep ontodynamic axiomatics, Act-Potential duality extension, and invariant harmonic bounds.
 * **`CoalescentCosmologyOrigin.lean`**: The **Little Bang** pre-Big Bang bridge, proving the complete elimination of initial cosmological singularities (R_min > 0).
 
 ### 5. Mind, Biology, & Immanent Telos (`v2.1.0`)
@@ -40,8 +41,9 @@ The repository is organized into **22 machine-verified Lean 4 modules** across c
 * **`CoalescentBiology.lean`**: Topological tuning-fork model of DNA, biological criticality bound K_c ≥ 1, and anti-chance variance Δ_bios ≥ 0 (immanent non-deterministic telos).
 
 ### 6. Meta-Mathematics, Set Theory & Peano Cohomology (`v2.2.0` / `v2.3.0`)
-* **`CoalescentZFCDuality.lean`**: Formalization of set-theoretic phase duality, continuum phase consistency, and non-independence of phase measure over ZFC.
-* **`PeanoCohomology.lean`**: Binding of Peano arithmetic, Gödelian non-singularity resolution, and bounded recursive arithmetic flow.
+* **`CoalescentZFCDuality-v2.lean`**: Formalization of set-theoretic phase duality, continuum phase consistency, and non-independence of phase measure over ZFC.
+* **`CoalescentPeanoCohomology-v2.lean`**: Binding of Peano arithmetic, Gödelian non-singularity resolution, integer cohomology H¹_coal(M, ℤ), and bounded recursive arithmetic flow (1 ⊕ 1 = 1).
+* **`RiemannCoalescentMathlibBridge-v2.lean`**: Foundation bridge to native Mathlib4 complex analysis types, continuous topology, and analytic manifold primitives.
 
 ### 7. Advanced QFT Renormalization, Unitarity & Quantum Foundations (`v2.4.0` – `v2.6.0`)
 * **`CoalescentRenormalization.lean`**: RG Flow Callan-Symanzik equation for ζ₀(μ), vanishing UV divergence (β_ζ = 0), and logarithmic dimensional transmutation of the Higgs scale.
@@ -102,7 +104,7 @@ cd TOE-coalescent
 # Build and check all proofs with Mathlib4
 lake build
 
-All 15 modules pass Lean 4 type-checking with **0 errors and 0 warnings**.
+All 23 modules pass Lean 4 type-checking with **0 errors and 0 warnings**.
 
 ---
 
